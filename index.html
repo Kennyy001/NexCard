@@ -3,15 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+
   <title>NexCard — Digital Card & Document Manager</title>
+
+  <!-- NEXCARD BROWSER LOGO / FAVICON -->
+  <link rel="icon" type="image/png" href="/nexcard-logo.png">
+  <link rel="shortcut icon" type="image/png" href="/nexcard-logo.png">
+  <link rel="apple-touch-icon" href="/nexcard-logo.png">
+
   <link rel="stylesheet" href="styles.css">
+
   <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
 </head>
 <body>
   <div class="app">
     <aside class="sidebar">
-      <div class="brand"><img class="brand-logo" src="nexcard-logo.png" alt="NexCard logo"><div class="brand-caption"><span>Digital Identity Vault</span></div></div>
+      <div class="brand">
+        <img class="brand-logo" src="nexcard-logo.png" alt="NexCard logo">
+        <div class="brand-caption"><span>Digital Identity Vault</span></div>
+      </div>
       <nav>
         <button class="nav active" data-view="dashboard">⌂ <span>Dashboard</span></button>
         <button class="nav" data-view="cards">▣ <span>My Cards</span></button>
@@ -27,38 +38,61 @@
 
     <main>
       <header class="topbar">
-        <div><div class="eyebrow">CARD MANAGEMENT</div><h1 id="pageTitle">Dashboard</h1></div>
+        <div>
+          <div class="eyebrow">CARD MANAGEMENT</div>
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
         <button class="primary" id="newCardBtn">＋ Create card</button>
       </header>
 
       <section id="dashboard" class="view active">
         <div class="hero">
-          <div><span class="pill">YOUR DIGITAL IDENTITY VAULT</span><h2>All your cards,<br><em>one secure place.</em></h2>
-          <p>Upload, design, organize, export and share digital cards from one dashboard.</p>
-          <button class="primary" id="heroCreate">Create your first card</button></div>
-          <div class="hero-art"><img class="hero-logo" src="nexcard-logo.png" alt="NexCard — Your Digital Identity Vault"></div>
+          <div>
+            <span class="pill">YOUR DIGITAL IDENTITY VAULT</span>
+            <h2>All your cards,<br><em>one secure place.</em></h2>
+            <p>Upload, design, organize, export and share digital cards from one dashboard.</p>
+            <button class="primary" id="heroCreate">Create your first card</button>
+          </div>
+          <div class="hero-art">
+            <img class="hero-logo" src="nexcard-logo.png" alt="NexCard — Your Digital Identity Vault">
+          </div>
         </div>
+
         <div class="stats">
           <div><span>Total cards</span><b id="statCards">0</b></div>
           <div><span>Profiles</span><b>1</b></div>
           <div><span>Shared</span><b id="statShared">0</b></div>
         </div>
-        <div class="section-head"><div><h3>Recent cards</h3><p>Your latest saved cards</p></div><button class="ghost" data-view-btn="cards">View all →</button></div>
+
+        <div class="section-head">
+          <div><h3>Recent cards</h3><p>Your latest saved cards</p></div>
+          <button class="ghost" data-view-btn="cards">View all →</button>
+        </div>
         <div id="recentGrid" class="card-grid"></div>
       </section>
 
       <section id="cards" class="view">
-        <div class="section-head"><div><h3>My Cards</h3><p>Your exact category and subcategory structure.</p></div><button class="primary" id="cardsCreate">＋ New card</button></div>
-        <div class="card-toolbar"><input id="cardSearch" type="search" placeholder="Search cards or documents..."><select id="categoryFilter"><option value="">All categories</option></select></div>
+        <div class="section-head">
+          <div><h3>My Cards</h3><p>Your exact category and subcategory structure.</p></div>
+          <button class="primary" id="cardsCreate">＋ New card</button>
+        </div>
+        <div class="card-toolbar">
+          <input id="cardSearch" type="search" placeholder="Search cards or documents...">
+          <select id="categoryFilter"><option value="">All categories</option></select>
+        </div>
         <div id="cardsGrid" class="card-groups"></div>
       </section>
 
       <section id="profile" class="view">
         <div class="profile-panel">
           <div class="avatar" id="profileAvatar">CV</div>
-          <div><h2 id="profileName">Your Profile</h2><p id="profileBio">Add your personal details to make your cards easier to share.</p></div>
+          <div>
+            <h2 id="profileName">Your Profile</h2>
+            <p id="profileBio">Add your personal details to make your cards easier to share.</p>
+          </div>
           <button class="secondary" id="editProfileBtn">Edit profile</button>
         </div>
+
         <div class="form-card">
           <h3>Profile details</h3>
           <div class="form-grid">
@@ -79,14 +113,18 @@
           <h3>Your Cards. Your Identity. One Place.</h3>
           <p>NexCard helps you organize, manage, access and share your important cards and documents from one convenient place.</p>
         </div>
+
         <div class="about-grid">
           <article class="about-panel">
-            <div class="about-icon">✦</div><h3>About NexCard</h3>
+            <div class="about-icon">✦</div>
+            <h3>About NexCard</h3>
             <p>A personal digital vault for identity documents, vehicle records, financial documents, education records, work IDs, health cards and other useful cards.</p>
             <p>Our goal is to make document organization simple and convenient, while keeping your cards private unless you choose to share them.</p>
           </article>
+
           <article class="about-panel developer-panel">
-            <div class="about-icon">&lt;/&gt;</div><h3>Developer</h3>
+            <div class="about-icon">&lt;/&gt;</div>
+            <h3>Developer</h3>
             <img class="developer-portrait" src="developer-portrait.png" alt="Portrait of NexCard developer Samrat Mahapatra">
             <div class="developer-name">Samrat Mahapatra</div>
             <p><strong>Independent Developer &amp; Creator of NexCard</strong></p>
@@ -95,20 +133,31 @@
             <p>NexCard is a project built with passion, creativity, and a commitment to making everyday digital life simpler.</p>
             <p class="muted-note">Thanks for being part of the NexCard journey! ❤️</p>
           </article>
+
           <article class="about-panel donate-panel">
-            <div class="about-icon">♥</div><h3>Support NexCard</h3>
+            <div class="about-icon">♥</div>
+            <h3>Support NexCard</h3>
             <p>If you find NexCard useful, you can support its continued development with a voluntary donation through PhonePe.</p>
-            <div class="qr-frame"><img src="donation-qr.png" alt="PhonePe donation QR code for Samrat Sinha Mahapatra"></div>
+            <div class="qr-frame">
+              <img src="donation-qr.png" alt="PhonePe donation QR code for Samrat Sinha Mahapatra">
+            </div>
             <div class="qr-caption">SCAN &amp; PAY USING PHONEPE</div>
             <div class="qr-owner">SAMRAT SINHA MAHAPATRA</div>
             <p class="donate-note">Donations are voluntary. Never share your UPI PIN or OTP.</p>
           </article>
         </div>
-        <div class="about-footer"><img src="nexcard-logo.png" alt="NexCard logo"><p>Your Cards. Your Identity. One Place.</p><small>© 2026 NexCard. All rights reserved.</small></div>
+
+        <div class="about-footer">
+          <img src="nexcard-logo.png" alt="NexCard logo">
+          <p>Your Cards. Your Identity. One Place.</p>
+          <small>© 2026 NexCard. All rights reserved.</small>
+        </div>
       </section>
 
       <section id="shared" class="view">
-        <div class="section-head"><div><h3>Shared Cards</h3><p>Cards you have generated share links for.</p></div></div>
+        <div class="section-head">
+          <div><h3>Shared Cards</h3><p>Cards you have generated share links for.</p></div>
+        </div>
         <div id="sharedGrid" class="card-grid"></div>
       </section>
     </main>
@@ -117,7 +166,9 @@
   <dialog id="cardDialog">
     <form method="dialog" id="cardForm" class="modal">
       <button class="close" value="cancel">×</button>
-      <h2>Create card</h2><p class="muted">Choose one of your categories, then select the exact document type.</p>
+      <h2>Create card</h2>
+      <p class="muted">Choose one of your categories, then select the exact document type.</p>
+
       <div class="form-grid">
         <label class="wide">Category<select id="cCategory" required><option value="">Select category</option></select></label>
         <label class="wide">Subcategory / Document<select id="cSubcategory" required disabled><option value="">Select category first</option></select></label>
@@ -131,28 +182,43 @@
         <label class="wide">Description<textarea id="cDesc" placeholder="Short card description"></textarea></label>
         <label class="wide">Upload card image<input id="cImage" type="file" accept="image/*"></label>
       </div>
-      <div class="modal-actions"><button class="secondary" value="cancel">Cancel</button><button class="primary" id="saveCard" value="default">Save card</button></div>
+
+      <div class="modal-actions">
+        <button class="secondary" value="cancel">Cancel</button>
+        <button class="primary" id="saveCard" value="default">Save card</button>
+      </div>
     </form>
   </dialog>
 
   <dialog id="editDialog">
     <form method="dialog" class="modal" id="editForm">
-      <button class="close" value="cancel">×</button><h2>Edit card</h2>
+      <button class="close" value="cancel">×</button>
+      <h2>Edit card</h2>
       <input type="hidden" id="eId">
+
       <div class="form-grid">
-        <label class="wide">Category<select id="eCategory"></select></label><label class="wide">Subcategory / Document<select id="eSubcategory"></select></label>
+        <label class="wide">Category<select id="eCategory"></select></label>
+        <label class="wide">Subcategory / Document<select id="eSubcategory"></select></label>
         <label>Title<input id="eTitle" required></label>
-        <label>Name<input id="eName"></label><label>Role<input id="eRole"></label>
-        <label>Phone<input id="ePhone"></label><label>Email<input id="eEmail"></label>
-        <label>Website<input id="eWebsite"></label><label>Color<input id="eColor" type="color"></label>
+        <label>Name<input id="eName"></label>
+        <label>Role<input id="eRole"></label>
+        <label>Phone<input id="ePhone"></label>
+        <label>Email<input id="eEmail"></label>
+        <label>Website<input id="eWebsite"></label>
+        <label>Color<input id="eColor" type="color"></label>
         <label class="wide">Description<textarea id="eDesc"></textarea></label>
         <label class="wide">Replace image<input id="eImage" type="file" accept="image/*"></label>
       </div>
-      <div class="modal-actions"><button class="secondary" value="cancel">Cancel</button><button class="primary" id="updateCard">Update</button></div>
+
+      <div class="modal-actions">
+        <button class="secondary" value="cancel">Cancel</button>
+        <button class="primary" id="updateCard">Update</button>
+      </div>
     </form>
   </dialog>
 
   <div id="toast" class="toast"></div>
+
   <script src="app.js"></script>
 </body>
 </html>
